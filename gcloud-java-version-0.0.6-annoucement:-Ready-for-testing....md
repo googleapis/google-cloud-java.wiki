@@ -16,7 +16,7 @@ If you are using Gradle, you can add this in your build.gradle:
        compile 'com.google.gcloud:gcloud-java:0.0.6'
     }
 
-You can refer to the [library Javadoc](http://googlecloudplatform.github.io/gcloud-java/apidocs/) and some [sample code](https://github.com/GoogleCloudPlatform/gcloud-java/tree/master/gcloud-java-examples).  
+You can refer to the [library Javadoc](http://googlecloudplatform.github.io/gcloud-java/site/0.0.6/apidocs/index.html) and some [sample code](https://github.com/GoogleCloudPlatform/gcloud-java/tree/master/gcloud-java-examples).  
 
 And if you’ve tried the library, please let us know what you think via email or you can file bugs in the github project. The earlier we get feedback usually the easier it is to address. We're looking forward to your feedback.
 
