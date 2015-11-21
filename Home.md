@@ -1,15 +1,18 @@
 # API Support
 
-## Functioning
+## Available
 
-- Cloud Datastore
+- [Cloud Datastore](https://github.com/GoogleCloudPlatform/gcloud-java/tree/master/gcloud-java-datastore)
+- [Cloud Storage](https://github.com/GoogleCloudPlatform/gcloud-java/tree/master/gcloud-java-storage)
 
 ## Designing / In progress
-- Cloud Storage
+
+- Big Query
+- Pub/Sub
+- Resource Manager
 
 ## Not started
-- Pub Sub
+
 - Compute Engine
 - Cloud SQL
-- Big Query
 - Cloud DNS
