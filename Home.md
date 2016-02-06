@@ -4,15 +4,19 @@
 
 - [Cloud Datastore](https://github.com/GoogleCloudPlatform/gcloud-java/tree/master/gcloud-java-datastore)
 - [Cloud Storage](https://github.com/GoogleCloudPlatform/gcloud-java/tree/master/gcloud-java-storage)
+- [Cloud BigQuery](https://github.com/GoogleCloudPlatform/gcloud-java/tree/master/gcloud-java-bigquery)
+- [Cloud Resource Manager](https://github.com/GoogleCloudPlatform/gcloud-java/tree/master/gcloud-java-resourcemanager)
 
 ## Designing / In progress
 
-- Big Query
+- DNS
 - Pub/Sub
-- Resource Manager
+- Compute Engine
+- Logging
 
 ## Not started
 
-- Compute Engine
+- Containers
 - Cloud SQL
-- Cloud DNS
+- Task Queue
+- Search
