@@ -12,4 +12,4 @@ The following table is a digest of features and enhancements requested through t
 |logging|fluentd transport for Java logging handler|[#1130](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1130)|backlog|
 |all|use tested, merged code for *.md files|[#1324](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1324)|backlog|
 |storage|fail entire write of InputStream|[#1232](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1232)|backlog|
-
+|logging|add fullLogName(String) method to LoggingOptions|[#1061](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1061)|backlog|
