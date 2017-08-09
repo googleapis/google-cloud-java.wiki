@@ -8,4 +8,5 @@ The following table is a digest of features and enhancements requested through t
 |{Big Data}|support for DropWizard framework|[#1209](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1209)|backlog|
 |all|add limits to utilities/add_snippets_to_file.py|[#1190](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1190)|backlog|
 |compute|add support for compute|[#1458](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1458)|backlog|
+|storage|support for pub/sub notifications|[#1420](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1420)|backlog|
 
