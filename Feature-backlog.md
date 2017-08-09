@@ -11,4 +11,5 @@ The following table is a digest of features and enhancements requested through t
 |storage|support for pub/sub notifications|[#1420](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1420)|backlog|
 |logging|fluentd transport for Java logging handler|[#1130](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1130)|backlog|
 |all|use tested, merged code for *.md files|[#1324](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1324)|backlog|
+|storage|fail entire write of InputStream|[#1232](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1232)|backlog|
 
