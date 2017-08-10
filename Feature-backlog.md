@@ -3,10 +3,10 @@ The following table is a digest of features and enhancements requested through t
 |API|Feature request detail|Issue URL(s)|Status|
 |---|---|---|---|
 |{Android}|Support signed android api keys|[#660](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/660)|backlog|
-|all|script for updating main README from module README|[#753](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/753)|backlog|
-|all|add limits to utilities/add_snippets_to_file.py|[#1190](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1190)|backlog|
-|all|support for DropWizard framework|[#1209](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1209)|backlog|
-|all|use tested, merged code for *.md files|[#1324](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1324)|backlog|
+|all/multiple|script for updating main README from module README|[#753](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/753)|backlog|
+|all/multiple|add limits to utilities/add_snippets_to_file.py|[#1190](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1190)|backlog|
+|all/multiple|support for DropWizard framework|[#1209](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1209)|backlog|
+|all/multiple|use tested, merged code for *.md files|[#1324](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1324)|backlog|
 |bigquery|Add support for etag checks|[#469](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/469)|backlog|
 |bigquery|support loading a POJO or Map|[#1370](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1370)|backlog|
 |bigquery|support for struct query parameters|[#1486](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1486)|backlog|
