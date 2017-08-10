@@ -14,6 +14,7 @@ The following table is a digest of features and enhancements requested through t
 |datastore|support TransactionOptions|[#677](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/677)|backlog|
 |logging|add fullLogName(String) method to LoggingOptions|[#1061](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1061)|backlog|
 |logging|fluentd transport for Java logging handler|[#1130](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1130)|backlog|
+|pubsub|Support default project for Pubsub|[#1646](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1646)|backlog|
 |pubsub|Support publishing to dynamic topics|[#2080](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2080)|backlog|
 |pubsub|Make specifying project ID optional for PubSub Topic|[#2094](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2094)|backlog|
 |resourcemanager|Provide builder for ProjectListOption.filter()|[#531](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/531)|backlog|
