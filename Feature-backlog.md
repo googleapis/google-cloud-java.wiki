@@ -16,6 +16,7 @@ The following table is a digest of features and enhancements requested through t
 |datastore|support TransactionOptions|[#677](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/677)|backlog|
 |resourcemanager|Provide builder for ProjectListOption.filter()|[#531](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/531)|backlog|
 |datastore|support async non-blocking calls|[#493](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/493)|backlog|
+|pubsub|Make specifying project ID optional for PubSub Topic|[#2094](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2094)|backlog|
 
 ## Eliminated from backlog  
 
