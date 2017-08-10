@@ -6,6 +6,7 @@ The following table is a digest of features and enhancements requested through t
 |all|script for updating main README from module README|[#753](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/753)|backlog|
 |all|add limits to utilities/add_snippets_to_file.py|[#1190](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1190)|backlog|
 |all|use tested, merged code for *.md files|[#1324](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1324)|backlog|
+|bigquery|Add support for etag checks|[#469](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/469)|backlog|
 |bigquery|support loading a POJO or Map|[#1370](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1370)|backlog|
 |bigquery|support for struct query parameters|[#1486](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1486)|backlog|
 |compute|add/update support for compute|[#1458](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1458) [#683](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/683)|backlog|
