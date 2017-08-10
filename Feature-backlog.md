@@ -2,6 +2,7 @@ The following table is a digest of features and enhancements requested through t
 
 |API|Feature request detail|Issue URL(s)|Status|
 |---|---|---|---|
+|{Android}|Support signed android api keys|[#660](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/660)|backlog|
 |{Big Data}|support for DropWizard framework|[#1209](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1209)|backlog|
 |all|script for updating main README from module README|[#753](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/753)|backlog|
 |all|add limits to utilities/add_snippets_to_file.py|[#1190](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1190)|backlog|
