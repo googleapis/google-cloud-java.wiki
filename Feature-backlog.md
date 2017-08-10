@@ -20,6 +20,7 @@ The following table is a digest of features and enhancements requested through t
 |pubsub|Support publishing to dynamic topics|[#2080](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2080)|backlog|
 |pubsub|Make specifying project ID optional for PubSub Topic|[#2094](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2094)|backlog|
 |resourcemanager|Provide builder for ProjectListOption.filter()|[#531](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/531)|backlog|
+|storage|Add an option for crc32/md5 client side validation for Storage.readAllBytes|[#353](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/353)|backlog|
 |storage|fail entire write of InputStream|[#1232](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1232)|backlog|
 |storage|support for pub/sub notifications|[#1420](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1420)|backlog|
 |storage|Batch copy for storage API|[#1628](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1628)|backlog|
