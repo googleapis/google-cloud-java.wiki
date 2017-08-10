@@ -14,6 +14,7 @@ The following table is a digest of features and enhancements requested through t
 |compute|Async API for Cloud Compute|[#2043](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2043)|backlog|
 |datastore|support async non-blocking calls|[#493](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/493)|backlog|
 |datastore|support TransactionOptions|[#677](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/677)|backlog|
+|datastore|Add Datastore mapping between POJO and Entity|[#2182](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2182)|backlog|
 |logging|add fullLogName(String) method to LoggingOptions|[#1061](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1061)|backlog|
 |logging|fluentd transport for Java logging handler|[#1130](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1130)|backlog|
 |logging|Logging should support loggers besides JUL|[#1439](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1439)|backlog|
