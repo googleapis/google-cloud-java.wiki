@@ -32,6 +32,7 @@ The following table is a digest of features and enhancements requested through t
 |storage|Provide a way to stream read/write requests using a single RPC call|[#72](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/72)|backlog|
 |storage|Use setProjection in DefaultStorageRpc.compose|[#289](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/289)|backlog|
 |storage|Add an option for crc32/md5 client side validation for Storage.readAllBytes|[#353](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/353)|backlog|
+|storage|Use RetryHelper for batch operation|[#371](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/371)|backlog|
 |storage|fail entire write of InputStream|[#1232](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1232)|backlog|
 |storage|support for pub/sub notifications|[#1420](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1420)|backlog|
 |storage|Batch copy for storage API|[#1628](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1628)|backlog|
