@@ -22,6 +22,7 @@ The following table is a digest of features and enhancements requested through t
 |datastore|Make Objectify work with google-cloud-datastore|[#350](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/350)|backlog|
 |datastore|support async non-blocking calls|[#493](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/493)|backlog|
 |datastore|support TransactionOptions|[#677](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/677)|backlog|
+|datastore|Make Key.toUrlSafe() consistent with the URL-safe key displayed in Google Cloud Datastore Console|[#1357](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1357)|backlog|
 |datastore|Add Datastore mapping between POJO and Entity|[#2182](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2182)|backlog|
 |logging|add fullLogName(String) method to LoggingOptions|[#1061](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1061)|backlog|
 |logging|fluentd transport for Java logging handler|[#1130](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1130)|backlog|
