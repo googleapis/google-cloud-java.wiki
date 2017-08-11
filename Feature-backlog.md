@@ -16,6 +16,7 @@ The following table is a digest of features and enhancements requested through t
 |compute|add/update support for compute|[#1458](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1458) [#683](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/683)|backlog|
 |compute|Async API for Cloud Compute|[#2043](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2043)|backlog|
 |datastore|Use try-with-resources for Transactions|[#49](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/49)|backlog|
+|datastore|Making Objectify work with google-cloud-datastore|[#350](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/350)|backlog|
 |datastore|support async non-blocking calls|[#493](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/493)|backlog|
 |datastore|support TransactionOptions|[#677](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/677)|backlog|
 |datastore|Add Datastore mapping between POJO and Entity|[#2182](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2182)|backlog|
