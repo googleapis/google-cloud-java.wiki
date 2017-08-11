@@ -13,6 +13,7 @@ The following table is a digest of features and enhancements requested through t
 |bigquery|Add support for etag checks|[#469](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/469)|backlog|
 |bigquery|support loading a POJO or Map|[#1370](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1370)|backlog|
 |bigquery|support for struct query parameters|[#1486](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1486)|backlog|
+|compute|Enhance docs with possible values of Compute operation's .error.errors[].code|[#751](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/751)|backlog|
 |compute|add/update support for compute|[#1458](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1458) [#683](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/683)|backlog|
 |compute|Async API for Cloud Compute|[#2043](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2043)|backlog|
 |datastore|Use try-with-resources for Transactions|[#49](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/49)|backlog|
