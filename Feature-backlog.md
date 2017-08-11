@@ -31,6 +31,7 @@ The following table is a digest of features and enhancements requested through t
 |pubsub|Make specifying project ID optional for PubSub Topic|[#2094](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2094)|backlog|
 |resourcemanager|Add "Organization" to gcloud-java-resourcemanager|[#319](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/319)|backlog|
 |resourcemanager|Support parent in Project|[#419](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/419)|backlog|
+|resourcemanager|Support UserCredentials|[#431](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/431)|backlog|
 |resourcemanager|Remove check for "Unnamed" name in ProjectInfo.fromPb()|[#484](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/484)|backlog|
 |resourcemanager|Provide builder for ProjectListOption.filter()|[#531](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/531)|backlog|
 |storage|Provide a way to stream read/write requests using a single RPC call|[#72](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/72)|backlog|
