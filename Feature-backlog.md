@@ -28,6 +28,7 @@ The following table is a digest of features and enhancements requested through t
 |pubsub|Support publishing to dynamic topics|[#2080](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2080)|backlog|
 |pubsub|Make specifying project ID optional for PubSub Topic|[#2094](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2094)|backlog|
 |resourcemanager|Add "Organization" to gcloud-java-resourcemanager|[#319](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/319)|backlog|
+|resourcemanager|Support parent in Project|[#419](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/419)|backlog|
 |resourcemanager|Provide builder for ProjectListOption.filter()|[#531](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/531)|backlog|
 |storage|Provide a way to stream read/write requests using a single RPC call|[#72](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/72)|backlog|
 |storage|Use setProjection in DefaultStorageRpc.compose|[#289](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/289)|backlog|
