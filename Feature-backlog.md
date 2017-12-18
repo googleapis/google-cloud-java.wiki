@@ -24,6 +24,7 @@ The following table is a digest of features and enhancements requested through t
 |datastore|support TransactionOptions|[#677](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/677)|backlog|
 |datastore|Make Key.toUrlSafe() consistent with the URL-safe key displayed in Google Cloud Datastore Console|[#1357](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1357)|backlog|
 |datastore|Add Datastore mapping between POJO and Entity|[#2182](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2182)|backlog|
+|datastore|Datastore driver should support ID reservation|[#2693](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2693)|backlog|
 |logging|add fullLogName(String) method to LoggingOptions|[#1061](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1061)|backlog|
 |logging|fluentd transport for Java logging handler|[#1130](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1130)|backlog|
 |logging|Logging should support loggers besides JUL|[#1439](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1439)|backlog|
@@ -42,7 +43,9 @@ The following table is a digest of features and enhancements requested through t
 |storage|Use RetryHelper for batch operation|[#371](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/371)|backlog|
 |storage|fail entire write of InputStream|[#1232](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1232)|backlog|
 |storage|support for pub/sub notifications|[#1420](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1420)|backlog|
-|storage|Batch copy for storage API|[#1628](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1628)|backlog|
+|storage|Batch copy for storage API|[#1628](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1628)
+|storage|Signed URLs for storage Blobs and Buckets|[#2702](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2702)|backlog|
+|container|Google cloud container library|
 
 ## Eliminated from backlog  
 
