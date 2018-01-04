@@ -1,4 +1,4 @@
-Google Cloud client libraries provide stats and traces with the use of the [OpenCensus][opencensus] instrumentation framework. Stats and trace collection is available from the following packages:
+Google Cloud client libraries provide stats and traces with the use of the [OpenCensus][opencensus] instrumentation framework.
 
 ## Traces
 
