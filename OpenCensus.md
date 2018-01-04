@@ -34,8 +34,8 @@ As an example, in order to upload data to Stackdriver Monitoring, register the S
 import io.opencensus.exporter.stats.stackdriver.StackdriverStatsExporter;
 
 StackdriverStatsExporter.createAndRegisterWithProjectId(
-        "google-project-id",
-        Duration.create(10, 0));
+   "google-project-id",
+   Duration.create(10, 0));
 ```
 
 [opencensus]: http://opencensus.io
