@@ -7,7 +7,9 @@ In order to upload the collected traces, users need to register a trace exporter
 For example, in order to upload traces to Stackdriver Trace, register a trace exporter in your main program. The Stackdriver exporter requires you to [enable](https://console.cloud.google.com/apis/dashboard) the Stackdriver Trace API on the Cloud Console and enable [ADC](https://developers.google.com/identity/protocols/application-default-credentials) for auth.
 
 ```
-TODO
+import io.opencensus.exporter.trace.stackdriver.StackdriverExporter;
+
+StackdriverExporter.createAndRegisterWithProjectId("google-cloud-project-id");
 ```
 
 ## Stats
@@ -27,7 +29,11 @@ Then, you can use the exporter of your choice to upload the collected stats to a
 As an example, in order to upload data to Stackdriver Monitoring, register the Stackdriver Monitoring exporter in your main program. The Stackdriver exporter requires you to [enable](https://console.cloud.google.com/apis/dashboard) the Stackdriver Monitoring API on the Cloud Console and enable [ADC](https://developers.google.com/identity/protocols/application-default-credentials) for auth.
 
 ```
-TODO
+import io.opencensus.exporter.stats.stackdriver.StackdriverStatsExporter;
+
+StackdriverStatsExporter.createAndRegisterWithProjectId(
+        "google-project-id",
+        Duration.create(10, 0));
 ```
 
 [opencensus]: http://opencensus.io
