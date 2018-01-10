@@ -42,6 +42,7 @@ The following table is a digest of features and enhancements requested through t
 |compute|Please support multiple network interfaces for compute instances|[#2250](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2250)|backlog|
 |compute|README.MD for Google Cloud Firestore missing transport section|[#2650](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2650)|backlog|
 |container|Google Cloud Container Library|[#2670](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2670)|backlog|
+|core|Fully document supported retry mechanisms|[#1445](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1445)|backlog|
 |datastore|Use try-with-resources for Transactions|[#49](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/49)|backlog|
 |datastore|Make Objectify work with google-cloud-datastore|[#350](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/350)|backlog|
 |datastore|support async non-blocking calls|[#493](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/493)|backlog|
