@@ -46,6 +46,7 @@ The following table is a digest of features and enhancements requested through t
 |core|Avoid FileReader|[#1537](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1537)|backlog|
 |core|Not obvious what *Options do in create() methods|[#1265](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1265)|backlog|
 |core|Document thread-safety|[#1238](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1238)|backlog|
+|core|Logging Structure should prefer map over iterable when serializing|[#2432](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2432)|backlog|
 |datastore|Use try-with-resources for Transactions|[#49](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/49)|backlog|
 |datastore|Make Objectify work with google-cloud-datastore|[#350](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/350)|backlog|
 |datastore|support async non-blocking calls|[#493](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/493)|backlog|
