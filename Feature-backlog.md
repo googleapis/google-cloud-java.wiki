@@ -32,6 +32,7 @@ The following table is a digest of features and enhancements requested through t
 |bigquery|Fill out integration tests for BigQuery|[#1609](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1609)|backlog|
 |bigquery|Provide a way to create a TableDefinition from a schema file|[#2308](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2308)|backlog|
 |bigquery|bigquery: tabledata.list tracking|[#2591](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2591)|backlog|
+|bigquery|bigquery: load local json file|[#2567](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2567)|backlog|
 |compute|Enhance docs with possible values of Compute operation's .error.errors[].code|[#751](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/751)|backlog|
 |compute|Consider moving Compute's ServiceAccount to core|[#958](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/958)|backlog|
 |compute|add/update support for compute|[#1458](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1458) [#683](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/683)|backlog|
