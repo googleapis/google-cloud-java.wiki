@@ -20,6 +20,7 @@ The following table is a digest of features and enhancements requested through t
 |all/multiple|Proposal to minimize Dependency Conflicts|[#2555](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2555)|backlog|
 |all/multiple|Release notes : no easy way for users to find latest versions @ a glance|[#2349](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2349)|backlog|
 |all/multiple|We should add unit-tests for api-client based spi classes|[#428](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/428)|backlog|
+|all/multiple|Add more convenient methods to com.google.cloud.Timestamp|[#2472](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2472)|backlog|
 |bigquery|Add support for etag checks|[#469](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/469)|backlog|
 |bigquery|support loading a POJO or Map|[#1370](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1370)|backlog|
 |bigquery|support for struct query parameters|[#1486](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1486)|backlog|
