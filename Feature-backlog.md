@@ -43,6 +43,7 @@ The following table is a digest of features and enhancements requested through t
 |compute|Launch GCE instance with GPU support|[#2303](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2303)|backlog|
 |compute|Please support multiple network interfaces for compute instances|[#2250](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2250)|backlog|
 |compute|README.MD for Google Cloud Firestore missing transport section|[#2650](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2650)|backlog|
+|compute|Getting labels from InstanceInfo class|[#2468](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2468)|backlog|
 |container|Google Cloud Container Library|[#2670](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2670)|backlog|
 |core|Fully document supported retry mechanisms|[#1445](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1445)|backlog|
 |core|Avoid FileReader|[#1537](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1537)|backlog|
