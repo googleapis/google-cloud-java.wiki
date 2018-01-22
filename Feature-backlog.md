@@ -39,7 +39,6 @@ The following table is a digest of features and enhancements requested through t
 |compute|add/update support for compute|[#1458](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1458) [#683](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/683)|backlog|
 |compute|Async API for Cloud Compute|[#2043](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2043)|backlog|
 |compute|Add Support for Specifying Min CPU Platform|[#2296](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2296)|backlog|
-|compute|Getting labels from InstanceInfo class|[#2468](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2468)|backlog|
 |compute|Launch GCE instance with GPU support|[#2303](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2303)|backlog|
 |compute|Please support multiple network interfaces for compute instances|[#2250](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2250)|backlog|
 |compute|README.MD for Google Cloud Firestore missing transport section|[#2650](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2650)|backlog|
