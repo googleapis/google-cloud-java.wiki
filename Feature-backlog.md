@@ -122,6 +122,7 @@ The following table is a digest of features and enhancements requested through t
 |storage|NIO: Using custom options reduces cross-bucket performance|[#1343](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1343)|backlog|
 |storage|Storage service should manage resumeable signedURL uploads|[#2462](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2462)|backlog|
 |storage|Storage::writer() provides no way to see metadata after writing.|[#2343](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2343)|backlog|
+|storage|Make Storage.update() rename an object|[#2672](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2672)|backlog|
 |taskqueues|TaskQueues API Please!|[#682](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/682)|backlog|
 |trace|Clients / Stubs cannot be mocked|[#2423](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2423)|backlog|
 |video intelligence|Make exception more informative when using FACE_DETECTION in `Feature` list for Video Intelligence API|[#2348](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2348)|backlog|
