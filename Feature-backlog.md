@@ -111,7 +111,6 @@ The following table is a digest of features and enhancements requested through t
 |storage|support for pub/sub notifications|[#1420](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1420)|backlog|
 |storage|Batch copy for storage API|[#1628](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1628)|backlog|
 |storage|Signed URLs for storage Blobs and Buckets|[#2702](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2702)|backlog|
-|storage|Add Canonicalized_Extension_Headers for signedURL builder|[#2000](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2000)|backlog|
 |storage|Add Storage.create() method which takes a restartable input stream|[#2620](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2620)|backlog|
 |storage|Add ability to batch Storage.create() requests|[#2351](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2351)|backlog|
 |storage|Add fromStorageUrl and toStorageUrl methods to BlobId|[#2397](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2397)|backlog|
@@ -131,4 +130,5 @@ The following table is a digest of features and enhancements requested through t
 
 |API|Feature request detail|Issue URL(s)|Status|Reason|
 |---|---|---|---|---|
+|storage|Add Canonicalized_Extension_Headers for signedURL builder|[#2000](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2000)|Finished|
 ||||||
