@@ -118,8 +118,6 @@ The following table is a digest of features and enhancements requested through t
 |storage|Add fromStorageUrl and toStorageUrl methods to BlobId|[#2397](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2397)|backlog|
 |storage|Ensure no normalization is done on Storage file names|[#1837](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1837)|backlog|
 |storage|Feature Request: Signed URLs for Google Cloud Storage Blobs and Buckets |[#2702](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2702)|backlog|
-|storage|GCStorage - Handle extension headers on signUrl generation|[#2421](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2421)|backlog|
-|storage|Method for assigning custom metadata missing|[#2517](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2517)|backlog|
 |storage|NIO: Using custom options reduces cross-bucket performance|[#1343](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1343)|backlog|
 |storage|Storage service should manage resumeable signedURL uploads|[#2462](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2462)|backlog|
 |storage|Storage::writer() provides no way to see metadata after writing.|[#2343](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2343)|backlog|
@@ -133,4 +131,6 @@ The following table is a digest of features and enhancements requested through t
 |API|Feature request detail|Issue URL(s)|Status|Reason|
 |---|---|---|---|---|
 |storage|Add Canonicalized_Extension_Headers for signedURL builder|[#2000](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2000)|Finished|
+|storage|GCStorage - Handle extension headers on signUrl generation|[#2421](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2421)|Finished|
+|storage|Method for assigning custom metadata missing|[#2517](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2517)|Finished|
 ||||||
