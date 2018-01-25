@@ -22,6 +22,7 @@ The following table is a digest of features and enhancements requested through t
 |all/multiple|We should add unit-tests for api-client based spi classes|[#428](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/428)|backlog|
 |all/multiple|Add more convenient methods to com.google.cloud.Timestamp|[#2472](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2472)|backlog|
 |all/multiple|Add Static Analysis to find bugs sooner|[#2546](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2546)|backlog|
+|all/multiple|Libraries with only an SPI layer are missing documentation|[#1536](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1536)|backlog|
 |bigquery|Add support for etag checks|[#469](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/469)|backlog|
 |bigquery|support loading a POJO or Map|[#1370](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1370)|backlog|
 |bigquery|support for struct query parameters|[#1486](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1486)|backlog|
