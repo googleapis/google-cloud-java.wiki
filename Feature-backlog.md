@@ -60,7 +60,6 @@ The following table is a digest of features and enhancements requested through t
 |datastore|support TransactionOptions|[#677](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/677)|backlog|
 |datastore|Make Key.toUrlSafe() consistent with the URL-safe key displayed in Google Cloud Datastore Console|[#1357](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1357)|backlog|
 |datastore|Add Datastore mapping between POJO and Entity|[#2182](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2182)|backlog|
-|datastore|Datastore driver should support ID reservation|[#2693](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2693)|backlog|
 |datastore|Add unit tests for Query classes|[#550](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/550)|backlog|
 |datastore|BaseEntity.toPb method is not public|[#1431](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1431)|backlog|
 |datastore|Client Library performance|[#2181](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2181)|backlog|
