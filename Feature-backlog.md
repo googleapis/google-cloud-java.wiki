@@ -90,7 +90,7 @@ The following table is a digest of features and enhancements requested through t
 |pubsub|Provide a ChannelProvider which can connect to the PubSub emulator|[#2248](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2248)|backlog|
 |pubsub|Provide sample code for overriding endpoints in GAPIC clients|[#2224](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2224)|backlog|
 |pubsub|`SubscriptionAdminClient` : Make creating a pull subscription more explicit than `PushConfig.getDefaultInstance()`|[#1874](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1874)|backlog|
-|pubsub|pubsub: allow users to configure number of Publisher connection|[#2644](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2644)|backlog|
+|pubsub|make `RetrySettings` easier to work with|[#2721](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2721)|backlog|
 |resourcemanager|Add "Organization" to gcloud-java-resourcemanager|[#319](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/319)|backlog|
 |resourcemanager|Support parent in Project|[#419](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/419)|backlog|
 |resourcemanager|Support UserCredentials|[#431](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/431)|backlog|
