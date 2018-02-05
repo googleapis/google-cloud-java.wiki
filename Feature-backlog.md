@@ -127,6 +127,7 @@ The following table is a digest of features and enhancements requested through t
 |taskqueues|TaskQueues API Please!|[#682](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/682)|backlog|
 |trace|Clients / Stubs cannot be mocked|[#2423](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2423)|backlog|
 |video intelligence|Make exception more informative when using FACE_DETECTION in `Feature` list for Video Intelligence API|[#2348](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2348)|backlog|
+|cloud build|Generate API|
 
 ## Eliminated from backlog  
 
