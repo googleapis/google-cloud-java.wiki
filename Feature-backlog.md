@@ -107,6 +107,7 @@ The following table is a digest of features and enhancements requested through t
 |spanner|Spanner - consider adding .set(...).toNull() method|[#1804](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1804)|backlog|
 |spanner|Spanner: add snippets/samples to all top level methods of main classes|[#1637](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1637)|backlog|
 |spanner|google-cloud-spanner: can't easily delete all leading and trailing rows in a table|[#1629](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1629)|backlog|
+|spanner|Expose a true asynchronous DatabaseClient|[#2875](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2875)|backlog|
 |speech|Provide Voice Activity Detector in SDKs|[#2236](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2236)|backlog|
 |storage|Provide a way to stream read/write requests using a single RPC call|[#72](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/72)|backlog|
 |storage|Use setProjection in DefaultStorageRpc.compose|[#289](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/289)|backlog|
