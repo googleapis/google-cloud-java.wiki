@@ -26,6 +26,7 @@ The following table is a digest of features and enhancements requested through t
 |all/multiple|Clean up: Convert from Maven to Gradle|[#1587](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1587)|backlog|
 |all/multiple|Clean up: Auth - stop reading gcloud's configuration directly|[#2272](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2272)|backlog|
 |all/multiple|Dependency Errors while using maven shaded jar|[#2491](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2491)|backlog|
+|all/multiple|Consider using partial builds for PRs|[#2853](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2853)|backlog|
 |bigquery|Add support for etag checks|[#469](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/469)|backlog|
 |bigquery|support loading a POJO or Map|[#1370](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1370)|backlog|
 |bigquery|support for struct query parameters|[#1486](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1486)|backlog|
