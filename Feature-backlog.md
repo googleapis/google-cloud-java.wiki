@@ -126,6 +126,7 @@ The following table is a digest of features and enhancements requested through t
 |storage|Storage::writer() provides no way to see metadata after writing.|[#2343](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2343)|backlog|
 |storage|Make Storage.update() rename an object|[#2672](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2672)|backlog|
 |storage|1st party - Composite GCS Uploads|[#2812](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2812)|backlog|
+|storage|Method listing the contents of a bucket in FakeStorageRpc does not use bucket name|[#2902](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2902)|backlog|
 |taskqueues|TaskQueues API Please!|[#682](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/682)|backlog|
 |trace|Clients / Stubs cannot be mocked|[#2423](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2423)|backlog|
 |video intelligence|Make exception more informative when using FACE_DETECTION in `Feature` list for Video Intelligence API|[#2348](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2348)|backlog|
