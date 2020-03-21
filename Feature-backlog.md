@@ -109,24 +109,6 @@ The following table is a digest of features and enhancements requested through t
 |spanner|google-cloud-spanner: can't easily delete all leading and trailing rows in a table|[#1629](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1629)|backlog|
 |spanner|Expose a true asynchronous DatabaseClient|[#2875](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2875)|backlog|
 |speech|Provide Voice Activity Detector in SDKs|[#2236](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2236)|backlog|
-|storage|Provide a way to stream read/write requests using a single RPC call|[#72](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/72)|backlog|
-|storage|Use setProjection in DefaultStorageRpc.compose|[#289](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/289)|backlog|
-|storage|Add an option for crc32/md5 client side validation for Storage.readAllBytes|[#353](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/353)|backlog|
-|storage|Use RetryHelper for batch operation|[#371](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/371)|backlog|
-|storage|fail entire write of InputStream|[#1232](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1232)|backlog|
-|storage|support for pub/sub notifications|[#1420](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1420)|backlog|
-|storage|Batch copy for storage API|[#1628](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1628)|backlog|
-|storage|Add Storage.create() method which takes a restartable input stream|[#2620](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2620)|backlog|
-|storage|Add ability to batch Storage.create() requests|[#2351](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2351)|backlog|
-|storage|Add fromStorageUrl and toStorageUrl methods to BlobId|[#2397](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2397)|backlog|
-|storage|Ensure no normalization is done on Storage file names|[#1837](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1837)|backlog|
-|storage|Feature Request: Signed URLs for Google Cloud Storage Blobs and Buckets |[#2702](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2702)|backlog|
-|storage|NIO: Using custom options reduces cross-bucket performance|[#1343](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/1343)|backlog|
-|storage|Storage service should manage resumeable signedURL uploads|[#2462](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2462)|backlog|
-|storage|Storage::writer() provides no way to see metadata after writing.|[#2343](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2343)|backlog|
-|storage|Make Storage.update() rename an object|[#2672](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2672)|backlog|
-|storage|1st party - Composite GCS Uploads|[#2812](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2812)|backlog|
-|storage|Method listing the contents of a bucket in FakeStorageRpc does not use bucket name|[#2902](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2902)|backlog|
 |taskqueues|TaskQueues API Please!|[#682](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/682)|backlog|
 |trace|Clients / Stubs cannot be mocked|[#2423](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2423)|backlog|
 |video intelligence|Make exception more informative when using FACE_DETECTION in `Feature` list for Video Intelligence API|[#2348](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2348)|backlog|
@@ -139,4 +121,8 @@ The following table is a digest of features and enhancements requested through t
 |storage|Add Canonicalized_Extension_Headers for signedURL builder|[#2000](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2000)|Finished|
 |storage|GCStorage - Handle extension headers on signUrl generation|[#2421](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2421)|Finished|
 |storage|Method for assigning custom metadata missing|[#2517](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2517)|Finished|
+|storage|Method listing the contents of a bucket in FakeStorageRpc does not use bucket name|[#2902](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2902)|Finished|
+|storage|Storage service should manage resumeable signedURL uploads|[#2462](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2462)|Finished|
+|storage|Feature Request: Signed URLs for Google Cloud Storage Blobs and Buckets |[#2702](https://github.com/GoogleCloudPlatform/google-cloud-java/issues/2702)|Finished|
+|storage|Feature Requests moved to respective repos ||Finished|
 ||||||
